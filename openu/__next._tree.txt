@@ -11,4 +11,4 @@
 :HL["/ishay-abakeev/img/snake.webp","image",{"imageSrcSet":"/ishay-abakeev/img/snake-640.webp 553w, /ishay-abakeev/img/snake.webp 1037w","imageSizes":"(max-width:760px) 30vw, 33vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"openu","h":96,"c":"$Q2"}]]
-0:{"b":"h-YkUUF58aUWLGBZHcSfC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3_XlVGc5TpV5Qlz27Gm1C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

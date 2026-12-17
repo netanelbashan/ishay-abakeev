@@ -2,4 +2,4 @@
 :HL["/ishay-abakeev/img/bug.webp","image",{"imageSrcSet":"/ishay-abakeev/img/bug-640.webp 640w, /ishay-abakeev/img/bug.webp 1200w","imageSizes":"40vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"h-YkUUF58aUWLGBZHcSfC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3_XlVGc5TpV5Qlz27Gm1C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

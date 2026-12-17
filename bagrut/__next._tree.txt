@@ -11,4 +11,4 @@
 :HL["/ishay-abakeev/img/calculator.webp","image",{"imageSrcSet":"/ishay-abakeev/img/calculator-640.webp 460w, /ishay-abakeev/img/calculator.webp 862w","imageSizes":"(max-width:760px) 30vw, 33vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"bagrut","h":96,"c":"$Q2"}]]
-0:{"b":"h-YkUUF58aUWLGBZHcSfC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3_XlVGc5TpV5Qlz27Gm1C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

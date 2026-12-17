@@ -9,4 +9,4 @@
 :HL["/ishay-abakeev/img/lamp.webp","image",{"imageSrcSet":"/ishay-abakeev/img/lamp-640.webp 452w, /ishay-abakeev/img/lamp.webp 848w","imageSizes":"(max-width:760px) 60vw, 38vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"private","h":96,"c":"$Q2"}]]
-0:{"b":"h-YkUUF58aUWLGBZHcSfC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3_XlVGc5TpV5Qlz27Gm1C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
