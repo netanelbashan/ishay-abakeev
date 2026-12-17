@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Check, ext } from "./bits";
 
@@ -11,5 +12,5 @@ export function MobileBar({ href, label, external = false }: { href: string; lab
     document.querySelectorAll("[data-hero],[data-buy],footer").forEach((e) => io.observe(e));
     return () => io.disconnect();
   }, []);
-  return <div className="mbar" data-show={show || undefined} inert={!show}><a className="btn" href={href} {...(external ? ext : {})}><Check />{label}</a></div>;
+  return <div className="mbar" data-show={show || undefined} inert={!show}>{external ? <a className="btn" href={href} {...ext}><Check />{label}</a> : <Link className="btn" href={href}><Check />{label}</Link>}</div>;
 }
