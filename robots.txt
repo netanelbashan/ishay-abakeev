@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://netanelbashan.github.io/ishay-abakeev/sitemap.xml

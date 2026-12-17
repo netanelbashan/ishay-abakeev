@@ -1,0 +1,12 @@
+:HL["/ishay-abakeev/_next/static/chunks/3d7j7qf7f9inf.css","style"]
+:HL["/ishay-abakeev/_next/static/media/30997f91f3dae324-s.p.1fn1jgi6rau12.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ishay-abakeev/_next/static/media/3c6004c439288360-s.p.2gbrlik1f02ib.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ishay-abakeev/_next/static/media/733224b78e14561e.p.09u328g9fwh01.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ishay-abakeev/_next/static/media/af20f594d26ec4fd-s.p.06674-1f_j6ex.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ishay-abakeev/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ishay-abakeev/_next/static/media/fc4cab53cf642c92.p.10kjp6e9th26d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ishay-abakeev/img/bug.webp","image",{"imageSrcSet":"/ishay-abakeev/img/bug-640.webp 640w, /ishay-abakeev/img/bug.webp 1200w","imageSizes":"40vw","fetchPriority":"high"}]
+:HL["/ishay-abakeev/img/lamp.webp","image",{"imageSrcSet":"/ishay-abakeev/img/lamp-640.webp 452w, /ishay-abakeev/img/lamp.webp 848w","imageSizes":"(max-width:760px) 60vw, 38vw","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"private","h":96,"c":"$Q2"}]]
+0:{"b":"h-YkUUF58aUWLGBZHcSfC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
