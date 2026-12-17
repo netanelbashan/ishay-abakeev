@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev -p 4721",
-    "build": "next build", "build:pages": "node --env-file=.env.pages node_modules/next/dist/bin/next build",
+    "build": "next build && node scripts/fix-export.mjs", "build:pages": "node --env-file=.env.pages node_modules/next/dist/bin/next build && node scripts/fix-export.mjs",
     "preview": "npx serve -l 4722 out",
     "typecheck": "tsc --noEmit"
   },
